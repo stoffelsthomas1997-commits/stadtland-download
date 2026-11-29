@@ -1,11 +1,14 @@
 {
-  "platform": "Windows 10 / 11, 64 Bit",
-  "notes": [
-    "Verbesserungen und Fehlerbehebungen.",
-    "Fick dich Ibo"
-  ],
+  "version": "0.199.20261129",
   "installerSize": 2323968,
-  "title": "Civic Hijack 0.198.20261129",
-  "version": "0.198.20261129",
-  "downloadSize": 186286935
+  "downloadSize": 186292446,
+  "notes": [
+    "Online-Koop: Mitspieler werden vom Host bestätigt und erscheinen zuverlässig in der Bank zum Überweisen.",
+    "Kurzer Verbindungsabbruch: Gäste verbinden sich bis zu einer Minute lang automatisch neu und bleiben in der Stadt.",
+    "Wer nach einem Abbruch wieder beitritt, bekommt sein Profil mit Geld, Haus und Autos sofort zurück.",
+    "Unterschiedliche Spielversionen im Online-Koop werden erkannt und klar gemeldet.",
+    "Bugfixes: hängende Verbindungen werden erkannt, große Städte kommen auch über langsamere Leitungen durch."
+  ],
+  "platform": "Windows 10 / 11, 64 Bit",
+  "title": "Civic Hijack · Stabilerer Online-Koop"
 }
