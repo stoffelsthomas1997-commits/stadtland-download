@@ -1,15 +1,11 @@
 {
-  "title": "Civic Hijack · Banküberfall zum Mitspielen, Hausbau & Atmosphäre",
   "platform": "Windows 10 / 11, 64 Bit",
-  "downloadSize": 186287892,
-  "installerSize": 2323968,
-  "version": "0.197.20261129",
   "notes": [
-    "Banküberfall zum Mitspielen: Im Film F drücken, als Polizei im Streifenwagen mitjagen und Geldsäcke aus dem Fluchtwagen schießen – 400 € Finderlohn pro Sack plus Einsatzprämie, im Koop mit bis zu vier Spielern.",
-    "Neue Verfolgungsjagd mit Rampensprung, Überschlag und Showdown an der Straßensperre. Das echte Rathaus wächst hinter Gerüst und Kran, alle Filmfiguren in der aktuellen Spielerfigur.",
-    "Eigenes Haus Modul für Modul bauen: Räume, Garage, Dächer, Balkone, Pool und über 40 Garten- und Freizeitteile frei aufs Grundstück setzen, jedes Teil mit eigenem Preis.",
-    "Neue Atmosphäre: tiefe Sonne mit langen Schatten, ziehende Wolkenschatten, Wind in den Bäumen, Morgennebel, Vogelschwärme, Glühwürmchen, fallendes Laub, Mond und Sterne.",
-    "Gehwege aus Pflaster, Waldboden oder Teer als Abkürzung für Fußgänger, Kombileitung Strom + Wasser und neuer Regler „Aufprallstärke“ bis 20×.",
-    "Bugfixes: Kreuzungen am Hang ohne Löcher, kein Boden mehr durch Straßen, Laufkamera nicht mehr vertauscht, Filmszenen ohne Ruckler, die Kamera bleibt am Ende des Überfalls nicht mehr am Wrack hängen."
-  ]
+    "Verbesserungen und Fehlerbehebungen.",
+    "Fick dich Ibo"
+  ],
+  "installerSize": 2323968,
+  "title": "Civic Hijack 0.198.20261129",
+  "version": "0.198.20261129",
+  "downloadSize": 186286935
 }
